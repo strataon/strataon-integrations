@@ -2,7 +2,16 @@
 
 Official integration guides and examples for STRATAON products.
 
-This repository provides technical documentation, configuration guides and examples for integrating STRATAON devices with third-party platforms and systems.
+## VMS Integration & Automation
+
+The STRATAON **miniPLC**, **miniENV** and **smartPDU** feature built-in integration capabilities that simplify connectivity with Video Management Systems (VMS), security platforms and third-party automation systems.
+
+- **Webhooks** — Event-driven notifications and real-time status updates.
+- **REST API** — Remote monitoring and control through standard HTTP requests.
+- **Token-based authentication** — Authentication of API requests using access tokens.
+- **Bidirectional communication** — Send events and receive commands from external platforms.
+
+These capabilities simplify the development of integrated security and automation solutions.
 
 ## Available Integrations
 
