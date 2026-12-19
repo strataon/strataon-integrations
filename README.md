@@ -13,20 +13,20 @@ The STRATAON **miniPLC**, **miniENV** and **smartPDU** feature built-in integrat
 
 These capabilities simplify the development of integrated security and automation solutions.
 
-## Available Integrations
+## Sample Integrations
 
-### Arteco
+### Arteco OMNIA VMS
 
-Integration between the STRATAON **miniPLC** and the Arteco monitoring platform.
+Integration between the STRATAON **miniPLC** and **OMNIA**, the Video Management Software (VMS) developed by Arteco.
 
-The integration supports bidirectional communication:
+This example demonstrates bidirectional communication:
 
-- miniPLC sending digital input states to Arteco using Webhooks.
-- Arteco sending commands to miniPLC digital outputs using the miniPLC REST API.
+- **miniPLC → OMNIA:** Sending digital input states through Webhooks.
+- **OMNIA → miniPLC:** Controlling digital outputs through the miniPLC REST API.
 
-Documentation:
+**Documentation:**
 
-- `arteco/miniplc/manual-miniplc-arteco.pdf`
+- [miniPLC + Arteco OMNIA Integration Guide](arteco/miniplc/manual-miniplc-arteco.pdf) (Portuguese)
 
 ## STRATAON Integration Resources
 
